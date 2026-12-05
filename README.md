@@ -4,7 +4,7 @@ Portfolio personal de David Ríos Ruedas, preparado para mantenimiento y publica
 
 ## Estado de la información
 
-La información se ha consolidado comparando el PDF `Portfolio David Ríos .pdf` con el texto de LinkedIn proporcionado. LinkedIn tiene prioridad para la experiencia reciente: David trabaja actualmente en Xerppa como Especialista en creación y postproducción de contenido audiovisual, con el posicionamiento de Especialista en IA generativa y Editor de vídeo.
+La información se ha consolidado comparando el PDF `Portfolio David Ríos .pdf` con el texto de LinkedIn proporcionado. LinkedIn tiene prioridad para la experiencia reciente: David trabajó en Xerppa (feb. 2025 — dic. 2026) como Especialista en creación y postproducción de contenido audiovisual, con el posicionamiento de Especialista en IA generativa y Editor de vídeo.
 
 El contenido confirmado incluye producción audiovisual, edición, fotografía, redes sociales, eventos, making-of, motion graphics, avatares virtuales, voces sintéticas, clonación de voz, doblaje multilingüe y sincronización labial. No se han inventado nombres de herramientas de IA; sí se han mantenido las herramientas explícitas de las fuentes: Adobe Premiere, Adobe After Effects, Canon EOS 60D y Sony a6500.
 
