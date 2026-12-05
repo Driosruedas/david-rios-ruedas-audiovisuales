@@ -4,9 +4,14 @@ Portfolio personal de David Ríos Ruedas, preparado para mantenimiento y publica
 
 ## Estado de la información
 
-La información se ha consolidado comparando el PDF `Portfolio David Ríos .pdf` con el texto de LinkedIn proporcionado. LinkedIn tiene prioridad para la experiencia reciente: David trabajó en Xerppa (feb. 2025 — dic. 2026) como Especialista en creación y postproducción de contenido audiovisual, con el posicionamiento de Especialista en IA generativa y Editor de vídeo.
+Actualizado en diciembre de 2026, en paralelo al CV nuevo.
 
-El contenido confirmado incluye producción audiovisual, edición, fotografía, redes sociales, eventos, making-of, motion graphics, avatares virtuales, voces sintéticas, clonación de voz, doblaje multilingüe y sincronización labial. No se han inventado nombres de herramientas de IA; sí se han mantenido las herramientas explícitas de las fuentes: Adobe Premiere, Adobe After Effects, Canon EOS 60D y Sony a6500.
+- **Xerppa:** feb. 2025 — dic. 2026. La etapa terminó: ya no figura como empresa actual. El resultado en Meta Ads se publica sin cifras.
+- **Experiencia:** «editor de vídeo desde 2016». El CV y la web deben decir lo mismo.
+- **Audiovisuales Alquitel:** eventos para Cosentino, Andy y Lucas y Tom Jones; Milán (Teatro Gerolamo), Portugal y otros destinos.
+- **Herramientas de IA publicadas:** Kling, Runway, Seedance, Magnific, Nano Banana, HeyGen, ElevenLabs, Claude Code, Remotion y Blender.
+- **CV descargable:** `public/assets/david-rios-ruedas-cv.pdf`, enlazado como «CV ↓» en la cabecera y «Descargar CV (PDF)» en contacto. Es una copia del CV de diseño: si el CV cambia, hay que sustituir este archivo y publicar.
+- **Disponibilidad:** la web no la indica.
 
 ## Tecnología elegida
 
@@ -120,6 +125,4 @@ Esto limita la extracción sencilla desde la propia web, aunque ninguna protecci
 ## Pendientes de contenido
 
 - Miniaturas y enlaces individuales de todos los proyectos del PDF.
-- Nombres concretos de las herramientas de IA, si se desean publicar y aparecen en una fuente verificable.
-- Formación y certificaciones, si existen.
-- CV descargable, solo cuando exista un archivo real.
+- Formación y certificaciones en la web (están en el CV).
