@@ -237,3 +237,71 @@ const observer = new IntersectionObserver((entries) => {
   })
 }, { threshold: 0.14 })
 document.querySelectorAll('.reveal').forEach((element) => observer.observe(element))
+
+// Estadísticas de uso con GoatCounter (sin cookies). Cada acción se anota como «evento»
+// en el panel: davidriosruedas.goatcounter.com. Si el contador no ha cargado o está
+// bloqueado, no se anota nada y la web funciona igual.
+const trackEvent = (name, title, tries = 0) => {
+  if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+    window.goatcounter.count({ path: name, title: title || name, event: true })
+  } else if (tries < 10) {
+    // El contador carga en segundo plano: se reintenta durante unos segundos.
+    setTimeout(() => trackEvent(name, title, tries + 1), 1000)
+  }
+}
+
+const slug = (text) => text
+  .normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+  .slice(0, 60)
+
+// Zona de la página donde está el enlace (para saber qué botón de LinkedIn se usa más).
+const zoneOf = (element) => {
+  if (element.closest('.site-header, header')) return 'cabecera'
+  if (element.closest('.site-footer')) return 'pie'
+  const section = element.closest('section[id]')
+  return section ? section.id : 'pagina'
+}
+
+// Fase de captura: se anota antes de que la miniatura se sustituya por el vídeo.
+document.addEventListener('click', (event) => {
+  const target = event.target.closest('a, button')
+  if (!target) return
+
+  if (target.matches('.video-thumb')) {
+    trackEvent(`video/${slug(target.dataset.title || 'sin-titulo')}`, `Vídeo: ${target.dataset.title}`)
+  } else if (target.matches('[data-copy-email]')) {
+    trackEvent('contacto/copiar-email', 'Contacto: copiar email')
+  } else if (target.matches('.carousel-slide, .carousel-expand')) {
+    trackEvent('fotos/ampliar', 'Fotos: ampliar fotografía')
+  } else if (target.tagName === 'A') {
+    const href = target.getAttribute('href') || ''
+    if (href.endsWith('.pdf')) trackEvent(`cv/descarga-${zoneOf(target)}`, 'CV: descarga')
+    else if (href.startsWith('mailto:')) trackEvent('contacto/email', 'Contacto: abrir email')
+    else if (href.startsWith('tel:')) trackEvent('contacto/telefono', 'Contacto: llamar')
+    else if (href.includes('linkedin.com')) trackEvent(`linkedin/${zoneOf(target)}`, `LinkedIn (${zoneOf(target)})`)
+    else if (href.includes('youtube.com')) trackEvent(`youtube/${slug(href.split('@')[1] || href)}`, 'Canal de YouTube de una placa')
+  }
+}, true)
+
+// Hasta dónde baja cada visitante: cada sección se anota una vez por visita.
+// Cuenta como vista cuando su parte de arriba llega al 60 % de la altura de la pantalla.
+let pendingSections = [...document.querySelectorAll('main section[id]')].filter((section) => section.id !== 'inicio')
+let sectionCheckQueued = false
+const checkSections = () => {
+  sectionCheckQueued = false
+  const limit = window.innerHeight * 0.6
+  pendingSections = pendingSections.filter((section) => {
+    if (section.getBoundingClientRect().top > limit) return true
+    trackEvent(`seccion/${section.id}`, `Sección vista: ${section.id}`)
+    return false
+  })
+  if (!pendingSections.length) window.removeEventListener('scroll', queueSectionCheck)
+}
+const queueSectionCheck = () => {
+  if (sectionCheckQueued) return
+  sectionCheckQueued = true
+  setTimeout(checkSections, 250)
+}
+window.addEventListener('scroll', queueSectionCheck, { passive: true })
+window.addEventListener('load', checkSections)
