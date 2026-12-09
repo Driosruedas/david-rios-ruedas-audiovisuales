@@ -144,6 +144,17 @@ img::selection {
     text-transform: uppercase;
 }
 
+/* Cada enlace del menú en una sola línea («Vídeo con IA», «Herramientas»). */
+.desktop-nav a {
+    white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+    .desktop-nav {
+        gap: 11px;
+    }
+}
+
 .desktop-nav a,
 .header-link,
 .mobile-nav a {
