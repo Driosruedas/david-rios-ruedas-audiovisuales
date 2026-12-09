@@ -257,7 +257,9 @@ const slug = (text) => text
 
 // Zona de la página donde está el enlace (para saber qué botón de LinkedIn se usa más).
 const zoneOf = (element) => {
+  if (element.closest('.mobile-nav')) return 'menu-movil'
   if (element.closest('.site-header, header')) return 'cabecera'
+  if (element.closest('.photo-modal')) return 'foto-ampliada'
   if (element.closest('.site-footer')) return 'pie'
   const section = element.closest('section[id]')
   return section ? section.id : 'pagina'
@@ -281,8 +283,28 @@ document.addEventListener('click', (event) => {
     else if (href.startsWith('tel:')) trackEvent('contacto/telefono', 'Contacto: llamar')
     else if (href.includes('linkedin.com')) trackEvent(`linkedin/${zoneOf(target)}`, `LinkedIn (${zoneOf(target)})`)
     else if (href.includes('youtube.com')) trackEvent(`youtube/${slug(href.split('@')[1] || href)}`, 'Canal de YouTube de una placa')
+    else if (href.startsWith('#')) {
+      // Menú y enlaces internos: desde qué zona y hacia qué sección.
+      const destino = href.slice(1) || 'inicio'
+      trackEvent(`navegacion/${zoneOf(target)}-a-${slug(destino)}`, `Navegación: de ${zoneOf(target)} a ${destino}`)
+    } else {
+      let host = href
+      try { host = new URL(href, window.location.href).hostname } catch { /* se usa el enlace tal cual */ }
+      trackEvent(`enlace/${slug(host)}`, `Enlace externo: ${host}`)
+    }
+  } else {
+    // Resto de botones: tema, menú, volver arriba, flechas de fotos, cerrar foto…
+    const names = { 'theme-toggle': 'cambiar-tema', 'menu-toggle': 'abrir-menu-movil', 'back-top': 'volver-arriba' }
+    const label = target.getAttribute('aria-label') || target.textContent.trim() || 'sin-nombre'
+    const name = names[target.id] || slug(label)
+    trackEvent(`boton/${name}`, `Botón: ${names[target.id] || label}`)
   }
 }, true)
+
+// Email copiado a mano (seleccionando el texto), sin usar el botón «Copiar email».
+document.addEventListener('copy', () => {
+  if (selectionIsCopyAllowed()) trackEvent('contacto/copiar-email-a-mano', 'Contacto: email copiado a mano')
+})
 
 // Hasta dónde baja cada visitante: cada sección se anota una vez por visita.
 // Cuenta como vista cuando su parte de arriba llega al 60 % de la altura de la pantalla.
@@ -290,7 +312,9 @@ let pendingSections = [...document.querySelectorAll('main section[id]')].filter(
 let sectionCheckQueued = false
 const checkSections = () => {
   sectionCheckQueued = false
-  const limit = window.innerHeight * 0.6
+  // Al llegar al final de la página cuenta todo lo que esté a la vista, aunque sea corto.
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4
+  const limit = atBottom ? window.innerHeight : window.innerHeight * 0.6
   pendingSections = pendingSections.filter((section) => {
     if (section.getBoundingClientRect().top > limit) return true
     trackEvent(`seccion/${section.id}`, `Sección vista: ${section.id}`)
