@@ -77,7 +77,7 @@ El workflow `.github/workflows/deploy-pages.yml` compila y publica automáticame
 6. Espera a que finalice la acción `Deploy to GitHub Pages`.
 7. GitHub mostrará la URL pública en **Settings > Pages**. El workflow usa HTTPS automáticamente.
 
-La URL pública prevista para este repositorio es `https://driosruedas.github.io/david-rios-ruedas-audiovisuales/`. GitHub Pages la servirá mediante HTTPS.
+La URL pública prevista para este repositorio es `https://davidriosruedas.com/`. GitHub Pages la servirá mediante HTTPS.
 
 ## Versionado Git
 
@@ -121,6 +121,11 @@ Esto limita la extracción sencilla desde la propia web, aunque ninguna protecci
 - Enlace externo a LinkedIn.
 - Tres publicaciones audiovisuales de LinkedIn incrustadas mediante iframe.
 - Cuatro vídeos de YouTube incrustados mediante iframe.
+
+## Dominio y páginas por especialidad
+
+- Dominio: `davidriosruedas.com` (Cloudflare, DNS sin proxy). Se conecta en **Settings > Pages > Custom domain**; con GitHub Actions no hace falta archivo `CNAME`.
+- Páginas: `/video-para-arquitectos/` y `/video-para-marcas-de-cosmetica/`. Una página nueva se añade también en `vite.config.js` y `public/sitemap.xml`.
 
 ## Pendientes de contenido
 

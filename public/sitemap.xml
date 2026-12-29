@@ -1,18 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/david-rios-ruedas-perfil.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/david-rios-ruedas.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/david-rios-ruedas-montana.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/anuncio-evento-ia-generativa.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/cobertura-estreno-kung-fu-panda-3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/making-of-outplay-productions.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/presentacion-producto-kalster.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/reel-promocional-redes-sociales.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/video-producto-xerppa-for-finance.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/video-youtube-finca-casarejo.jpg</image:loc></image:image>
-    <image:image><image:loc>https://driosruedas.github.io/david-rios-ruedas-audiovisuales/assets/miniaturas/reel-presentacion-investigadora-ia.jpg</image:loc></image:image>
+    <loc>https://davidriosruedas.com/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas-perfil.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas-montana.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/anuncio-evento-ia-generativa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/cobertura-estreno-kung-fu-panda-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/making-of-outplay-productions.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/presentacion-producto-kalster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/reel-promocional-redes-sociales.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/video-producto-xerppa-for-finance.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/video-youtube-finca-casarejo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/miniaturas/reel-presentacion-investigadora-ia.jpg</image:loc></image:image>
+  </url>
+  <!-- especialidades -->
+  <url>
+    <loc>https://davidriosruedas.com/video-para-arquitectos/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/linea-planta.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/cimentacion.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/muros-piedra-ladrillo.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/estructura-cubierta.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/casa-terminada.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/anochecer-piscina.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/porche.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/patio-encina.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/salon.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/arquitectura/cocina.webp</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-arquitectura-casa-rural-3d.jpg</video:thumbnail_loc><video:title>Casa rural en 3D: del terreno a la vivienda terminada</video:title><video:description>Animación 3D de arquitectura de 76 segundos: la planta se dibuja sobre el terreno, se levantan la cimentación, los muros y la cubierta, y se recorre la casa rural terminada hasta el anochecer.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-arquitectura-casa-rural-3d.mp4</video:content_loc><video:duration>76</video:duration></video:video>
+  </url>
+  <url>
+    <loc>https://davidriosruedas.com/video-para-marcas-de-cosmetica/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/labios-terracota.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/vestido-saten.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/sastre-lino.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/pendiente-dorado.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/barra-granate.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/aplicacion-pintalabios.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/mar-vestido-blanco.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/bodegon-pintalabios.webp</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-cosmetica-pintalabios-ia.jpg</video:thumbnail_loc><video:title>Anuncio de pintalabios creado con IA</video:title><video:description>Anuncio vertical de pintalabios de 24 segundos creado con inteligencia artificial: dos tonos, terracota y granate, en un ambiente mediterráneo de luz natural, lino y mar.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-cosmetica-pintalabios-ia.mp4</video:content_loc><video:duration>24</video:duration></video:video>
   </url>
 </urlset>

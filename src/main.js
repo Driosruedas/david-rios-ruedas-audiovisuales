@@ -195,6 +195,11 @@ if (carousel) {
   restartAutoAdvance()
 }
 
+// Fotogramas de las páginas por especialidad: se amplían al pulsarlos.
+document.querySelectorAll('.still-button').forEach((button) => {
+  button.addEventListener('click', () => openPhotoModal(button.dataset.image, button.dataset.alt))
+})
+
 photoModal.addEventListener('click', (event) => {
   if (event.target.matches('[data-close-modal]') || event.target.matches('.photo-modal__close')) {
     closePhotoModal()
@@ -274,7 +279,7 @@ document.addEventListener('click', (event) => {
     trackEvent(`video/${slug(target.dataset.title || 'sin-titulo')}`, `Vídeo: ${target.dataset.title}`)
   } else if (target.matches('[data-copy-email]')) {
     trackEvent('contacto/copiar-email', 'Contacto: copiar email')
-  } else if (target.matches('.carousel-slide, .carousel-expand')) {
+  } else if (target.matches('.carousel-slide, .carousel-expand, .still-button')) {
     trackEvent('fotos/ampliar', 'Fotos: ampliar fotografía')
   } else if (target.tagName === 'A') {
     const href = target.getAttribute('href') || ''
@@ -287,6 +292,10 @@ document.addEventListener('click', (event) => {
       // Menú y enlaces internos: desde qué zona y hacia qué sección.
       const destino = href.slice(1) || 'inicio'
       trackEvent(`navegacion/${zoneOf(target)}-a-${slug(destino)}`, `Navegación: de ${zoneOf(target)} a ${destino}`)
+    } else if (href.startsWith('./') || href.startsWith('../')) {
+      // Enlaces entre la portada y las páginas por especialidad.
+      const destino = slug(href) || 'portfolio'
+      trackEvent(`navegacion/${zoneOf(target)}-a-${destino}`, `Navegación: de ${zoneOf(target)} a ${destino}`)
     } else {
       let host = href
       try { host = new URL(href, window.location.href).hostname } catch { /* se usa el enlace tal cual */ }
@@ -300,6 +309,11 @@ document.addEventListener('click', (event) => {
     trackEvent(`boton/${name}`, `Botón: ${names[target.id] || label}`)
   }
 }, true)
+
+// Vídeo principal de las páginas por especialidad: se anota la primera reproducción.
+document.querySelectorAll('.case-video').forEach((video) => {
+  video.addEventListener('play', () => trackEvent(`video/${slug(video.dataset.title)}`, `Vídeo: ${video.dataset.title}`), { once: true })
+})
 
 // Email copiado a mano (seleccionando el texto), sin usar el botón «Copiar email».
 document.addEventListener('copy', () => {
