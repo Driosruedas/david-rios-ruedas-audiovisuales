@@ -125,7 +125,7 @@ Esto limita la extracción sencilla desde la propia web, aunque ninguna protecci
 ## Dominio y páginas por especialidad
 
 - Dominio: `davidriosruedas.com` (Cloudflare, DNS sin proxy). Se conecta en **Settings > Pages > Custom domain**; con GitHub Actions no hace falta archivo `CNAME`.
-- Páginas: `/video-para-arquitectos/` y `/video-para-marcas-de-cosmetica/`. Una página nueva se añade también en `vite.config.js` y `public/sitemap.xml`.
+- Páginas: `/video-para-arquitectos/`, `/video-para-marcas-de-cosmetica/` y `/video-para-saas/`. Una página nueva se añade también en `vite.config.js` y `public/sitemap.xml`.
 
 ## Pendientes de contenido
 

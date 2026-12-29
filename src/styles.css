@@ -2056,3 +2056,172 @@ a.yt-plaque {
         font-size: 20px;
     }
 }
+
+/* Página de SaaS: vídeos con texto, tabla de formatos y enlace en la portada */
+.card-link--row {
+    margin-top: 18px;
+    border: 1px solid var(--line);
+    background: var(--white);
+}
+
+.case-figure--embed .video-thumb,
+.case-figure--embed iframe,
+.work-media--wide .video-thumb,
+.work-media--wide iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.work-media--tall .video-thumb,
+.work-media--tall iframe,
+.work-media--tall video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    border: 0;
+    background: #0d1513;
+}
+
+.work-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+    gap: 44px;
+    align-items: center;
+    scroll-margin-top: 110px;
+}
+
+.work-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 44px;
+    margin-top: 64px;
+}
+
+.work-row--tall {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 28px;
+}
+
+.work-copy h3 {
+    margin-bottom: 14px;
+    font: 700 28px/1.1 'Syne', sans-serif;
+    letter-spacing: -.03em;
+}
+
+.work-copy p,
+.table-intro {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.work-copy .work-meta {
+    font-size: 13px;
+}
+
+.stills-section {
+    padding-top: 0;
+}
+
+ol.step-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.table-intro {
+    max-width: 640px;
+    margin-top: 28px;
+}
+
+.format-table {
+    width: 100%;
+    margin-top: 34px;
+    border-collapse: collapse;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.format-table th,
+.format-table td {
+    padding: 18px 20px 18px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+.format-table thead th {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.format-table td {
+    color: var(--muted);
+}
+
+.format-table a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+    .work-pair {
+        gap: 28px;
+    }
+
+    .work-row--tall {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: start;
+    }
+}
+
+@media (max-width: 800px) {
+    .work-row,
+    .work-pair {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .work-pair {
+        gap: 48px;
+        margin-top: 48px;
+    }
+
+    .stills-section {
+        padding-top: 0;
+    }
+
+    .format-table thead {
+        display: none;
+    }
+
+    .format-table tr {
+        display: block;
+        padding: 20px 0;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .format-table th,
+    .format-table td {
+        display: block;
+        padding: 3px 0;
+        border: 0;
+    }
+
+    .format-table tbody th {
+        padding-bottom: 8px;
+        font-size: 17px;
+    }
+
+    .format-table td::before {
+        content: attr(data-label) ': ';
+        color: var(--ink);
+        font-weight: 600;
+    }
+}

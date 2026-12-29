@@ -44,4 +44,18 @@
     <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/bodegon-pintalabios.webp</image:loc></image:image>
     <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-cosmetica-pintalabios-ia.jpg</video:thumbnail_loc><video:title>Anuncio de pintalabios creado con IA</video:title><video:description>Anuncio vertical de pintalabios de 24 segundos creado con inteligencia artificial: dos tonos, terracota y granate, en un ambiente mediterráneo de luz natural, lino y mar.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-cosmetica-pintalabios-ia.mp4</video:content_loc><video:duration>24</video:duration></video:video>
   </url>
+  <url>
+    <loc>https://davidriosruedas.com/video-para-saas/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://davidriosruedas.com/assets/saas/respuestas-ia-contradictorias.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/saas/capas-xerppa-mcp.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/saas/capa-xerppa-for-finance.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/saas/agente-oficina-ordenador.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/saas/agente-parada-movil.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/saas/agente-casa-tableta.webp</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-producto-xerppa-mcp.jpg</video:thumbnail_loc><video:title>Xerppa MCP: qué hay debajo de tu IA financiera</video:title><video:description>Vídeo explicativo de 50 segundos: una caja 3D se separa en capas para mostrar cómo se conecta una IA como Claude o ChatGPT con los datos financieros de una empresa.</video:description><video:player_loc>https://www.youtube.com/embed/xl64wveOeSg</video:player_loc><video:duration>50</video:duration></video:video>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-saas-xerppa-finance-agent.jpg</video:thumbnail_loc><video:title>Xerppa Finance Agent: tus finanzas con IA en cualquier dispositivo</video:title><video:description>Vídeo de 25 segundos que muestra una aplicación SaaS en uso: la misma persona consulta sus finanzas en el ordenador, el móvil y la tableta.</video:description><video:player_loc>https://www.youtube.com/embed/PK-hp_vNIfU</video:player_loc><video:duration>25</video:duration></video:video>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/short-saas-presupuestos-ia-xerppa.jpg</video:thumbnail_loc><video:title>Olvídate del Excel: presupuestos con IA en Xerppa</video:title><video:description>Short vertical de 30 segundos sobre una función concreta: crear y comparar versiones de un presupuesto con IA.</video:description><video:player_loc>https://www.youtube.com/embed/0cl-OGROVj4</video:player_loc><video:duration>30</video:duration></video:video>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-producto-xerppa-for-finance.jpg</video:thumbnail_loc><video:title>Vídeo de producto para Xerppa for Finance</video:title><video:description>Vídeo vertical de 60 segundos en el que una controller financiera, creada con IA, cuenta el problema de trabajar con hojas de cálculo y cómo lo resuelve la aplicación.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-producto-xerppa-for-finance.mp4</video:content_loc><video:duration>60</video:duration></video:video>
+  </url>
 </urlset>
