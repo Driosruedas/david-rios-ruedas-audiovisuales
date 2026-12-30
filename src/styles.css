@@ -1674,7 +1674,7 @@ a.yt-plaque {
 /* Destacados de la portada: horizontal y vertical con la misma altura (16/9 y 9/16) */
 .featured-grid {
     display: grid;
-    grid-template-columns: minmax(0, 3.16fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 3.16fr) minmax(0, 1fr) minmax(0, 1fr);
     gap: 18px;
     margin-top: 18px;
 }
@@ -2223,5 +2223,130 @@ ol.step-list {
         content: attr(data-label) ': ';
         color: var(--ink);
         font-weight: 600;
+    }
+}
+
+/* Portada: con tres destacados, en pantallas medianas la casa ocupa la fila entera */
+@media (min-width: 801px) and (max-width: 1100px) {
+    .featured-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured-card--wide {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Página de producto 3D: despiece numerado y funciones */
+.exploded-image {
+    position: relative;
+}
+
+.exploded-dot {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    margin: -15px 0 0 -15px;
+    border: 2px solid #fffdf9;
+    border-radius: 50%;
+    background: #14211f;
+    color: #fffdf9;
+    font: 500 13px/1 'DM Mono', monospace;
+    pointer-events: none;
+}
+
+.exploded-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px 34px;
+    margin: 18px 0 0;
+    padding: 0;
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    list-style: none;
+    counter-reset: pieza;
+}
+
+.exploded-list li {
+    display: grid;
+    grid-template-columns: 26px 1fr;
+    counter-increment: pieza;
+}
+
+.exploded-list li::before {
+    padding-top: 2px;
+    color: var(--ink);
+    content: counter(pieza);
+    font: 500 14px/1.5 'DM Mono', monospace;
+}
+
+.exploded-list strong {
+    color: var(--ink);
+}
+
+.features-section {
+    padding-top: 0;
+}
+
+.features-section .stills {
+    gap: 54px 18px;
+}
+
+.feature h3 {
+    margin: 20px 0 8px;
+    font: 700 22px/1.15 'Syne', sans-serif;
+    letter-spacing: -.03em;
+}
+
+.feature p {
+    max-width: 44ch;
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.feature--wide {
+    margin-top: 54px;
+}
+
+.feature--wide p {
+    max-width: 62ch;
+}
+
+@media (max-width: 800px) {
+    .exploded-dot {
+        width: 16px;
+        height: 16px;
+        margin: -8px 0 0 -8px;
+        border-width: 1px;
+        font-size: 9px;
+    }
+
+    .exploded-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .features-section .stills {
+        gap: 40px;
+    }
+
+    .feature--wide {
+        margin-top: 40px;
+    }
+}
+
+/* Etiquetas de los destacados verticales: enteras aunque la columna sea estrecha */
+@media (min-width: 1101px) {
+    .featured-card--tall .embed-label {
+        padding-inline: 14px;
+        font-size: 9px;
+        line-height: 13px;
+        letter-spacing: 0;
     }
 }

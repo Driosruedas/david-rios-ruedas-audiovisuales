@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://davidriosruedas.com/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas-perfil.jpg</image:loc></image:image>
     <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas.jpg</image:loc></image:image>
     <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas-montana.jpg</image:loc></image:image>
@@ -57,5 +57,18 @@
     <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-saas-xerppa-finance-agent.jpg</video:thumbnail_loc><video:title>Xerppa Finance Agent: tus finanzas con IA en cualquier dispositivo</video:title><video:description>Vídeo de 25 segundos que muestra una aplicación SaaS en uso: la misma persona consulta sus finanzas en el ordenador, el móvil y la tableta.</video:description><video:player_loc>https://www.youtube.com/embed/PK-hp_vNIfU</video:player_loc><video:duration>25</video:duration></video:video>
     <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/short-saas-presupuestos-ia-xerppa.jpg</video:thumbnail_loc><video:title>Olvídate del Excel: presupuestos con IA en Xerppa</video:title><video:description>Short vertical de 30 segundos sobre una función concreta: crear y comparar versiones de un presupuesto con IA.</video:description><video:player_loc>https://www.youtube.com/embed/0cl-OGROVj4</video:player_loc><video:duration>30</video:duration></video:video>
     <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-producto-xerppa-for-finance.jpg</video:thumbnail_loc><video:title>Vídeo de producto para Xerppa for Finance</video:title><video:description>Vídeo vertical de 60 segundos en el que una controller financiera, creada con IA, cuenta el problema de trabajar con hojas de cálculo y cómo lo resuelve la aplicación.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-producto-xerppa-for-finance.mp4</video:content_loc><video:duration>60</video:duration></video:video>
+  </url>
+  <url>
+    <loc>https://davidriosruedas.com/video-de-producto-3d/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/despiece-robot-aspirador.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/cepillo-central-robot.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/robot-friega-cafe.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/robot-rincon-cepillo-lateral.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/robot-sensores-obstaculos.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/estacion-vaciado-robot.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/app-movil-robot-aspirador.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/robot-bajo-sofa.webp</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-producto-robot-aspirador-3d.jpg</video:thumbnail_loc><video:title>Pelusa: vídeo de producto 3D de un robot aspirador</video:title><video:description>Vídeo vertical de producto de 46 segundos hecho en 3D: un robot aspirador ficticio barre, friega, llega al rincón, pasa bajo el sofá y se vacía solo en su estación.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-producto-robot-aspirador-3d.mp4</video:content_loc><video:duration>46</video:duration></video:video>
   </url>
 </urlset>

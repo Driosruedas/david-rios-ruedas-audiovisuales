@@ -13,6 +13,7 @@ export default defineConfig({
                 arquitectura: page('video-para-arquitectos'),
                 cosmetica: page('video-para-marcas-de-cosmetica'),
                 saas: page('video-para-saas'),
+                producto: page('video-de-producto-3d'),
             },
         },
     },
