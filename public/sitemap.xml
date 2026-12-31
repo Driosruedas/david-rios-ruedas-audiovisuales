@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://davidriosruedas.com/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas-perfil.jpg</image:loc></image:image>
     <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas.jpg</image:loc></image:image>
     <image:image><image:loc>https://davidriosruedas.com/assets/david-rios-ruedas-montana.jpg</image:loc></image:image>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://davidriosruedas.com/video-para-marcas-de-cosmetica/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/labios-terracota.webp</image:loc></image:image>
     <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/vestido-saten.webp</image:loc></image:image>
     <image:image><image:loc>https://davidriosruedas.com/assets/cosmetica/sastre-lino.webp</image:loc></image:image>
@@ -70,5 +70,25 @@
     <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/app-movil-robot-aspirador.webp</image:loc></image:image>
     <image:image><image:loc>https://davidriosruedas.com/assets/producto-3d/robot-bajo-sofa.webp</image:loc></image:image>
     <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-producto-robot-aspirador-3d.jpg</video:thumbnail_loc><video:title>Pelusa: vídeo de producto 3D de un robot aspirador</video:title><video:description>Vídeo vertical de producto de 46 segundos hecho en 3D: un robot aspirador ficticio barre, friega, llega al rincón, pasa bajo el sofá y se vacía solo en su estación.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-producto-robot-aspirador-3d.mp4</video:content_loc><video:duration>46</video:duration></video:video>
+  </url>
+  <url>
+    <loc>https://davidriosruedas.com/video-promocional-deportivo/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/muay-thai-campeona-ring.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/muay-thai-patada-saco.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/muay-thai-directo-guante.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/esqui-canal-rocas.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/esqui-salto-roca.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/esqui-gafas-reflejo-montana.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/baloncesto-vuelo-mate.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/baloncesto-bote-pista.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/baloncesto-duelo-aire.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/escalada-desplome-atardecer.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/escalada-pared-roca.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/escalada-manos-magnesio.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/cafe-preentreno-bolsa-taza.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/guantes-boxeo-polvo-cafe.webp</image:loc></image:image>
+    <image:image><image:loc>https://davidriosruedas.com/assets/deporte/cafe-en-polvo-cayendo.webp</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://davidriosruedas.com/assets/miniaturas/video-deportivo-cafe-preentreno-ia.jpg</video:thumbnail_loc><video:title>Coffee Pre-Workout: anuncio deportivo creado con IA</video:title><video:description>Anuncio vertical de 35 segundos creado con inteligencia artificial para un café preentreno ficticio, con cuatro deportes: muay thai, esquí, baloncesto y escalada.</video:description><video:content_loc>https://davidriosruedas.com/assets/videos/video-deportivo-cafe-preentreno-ia.mp4</video:content_loc><video:duration>35</video:duration></video:video>
   </url>
 </urlset>
